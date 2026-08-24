@@ -62,6 +62,7 @@ Here’s a detailed look at some of the categories and resources available in th
 - **Khan Academy**: Offers free online courses and resources. Visit [Khan Academy](https://www.khanacademy.org).
 - **Coursera**: Access courses from top universities. Check out [Coursera](https://www.coursera.org).
 - **Google Scholar**: A freely accessible web search engine for scholarly literature. Visit [Google Scholar](https://scholar.google.com).
+- **Random Animal Picker**: A free, no-signup web reference for exploring real animals through photos, concise facts, source links, and related species. Visit [Random Animal Picker](https://randomanimalpicker.com/).
 
 ## Contributing
 
