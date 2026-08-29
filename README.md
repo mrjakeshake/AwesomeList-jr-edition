@@ -38,6 +38,7 @@ Here’s a detailed look at some of the categories and resources available in th
 - **OpenAI**: Explore the capabilities of advanced AI models. Visit [OpenAI](https://openai.com).
 - **Hugging Face**: A hub for sharing and using AI models. Check out [Hugging Face](https://huggingface.co).
 - **Google AI**: Learn about the latest AI research and tools from Google. Visit [Google AI](https://ai.google).
+- **Agent QA**: Evaluate AI agents on repeatable browser and mobile tasks with trajectory capture and pass/fail assertions. Visit [Agent QA](https://github.com/vostride/agent-qa). Agent QA is source-available under FSL-1.1-ALv2; each release converts to Apache-2.0 after two years.
 
 ### Cybersecurity
 
