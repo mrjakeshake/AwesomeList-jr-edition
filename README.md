@@ -38,6 +38,7 @@ Here’s a detailed look at some of the categories and resources available in th
 - **OpenAI**: Explore the capabilities of advanced AI models. Visit [OpenAI](https://openai.com).
 - **Hugging Face**: A hub for sharing and using AI models. Check out [Hugging Face](https://huggingface.co).
 - **Google AI**: Learn about the latest AI research and tools from Google. Visit [Google AI](https://ai.google).
+- **NextReset**: Check source-linked public Codex reset history and official AI service incidents at [NextReset](https://nextreset.ai/).
 
 ### Cybersecurity
 
